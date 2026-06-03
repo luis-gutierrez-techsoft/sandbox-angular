@@ -1,7 +1,12 @@
 import { CommonModule } from '@angular/common';
-import { Component, input } from '@angular/core';
+import { Component, computed, input } from '@angular/core';
 
 type ButtonVariant = 'primary' | 'secondary';
+
+const VARIANT_CLASSES: Record<ButtonVariant, string> = {
+  primary: 'bg-blue-500 text-white',
+  secondary: 'bg-gray-500 text-white',
+}
 
 @Component({
   selector: 'lib-button',
@@ -9,15 +14,16 @@ type ButtonVariant = 'primary' | 'secondary';
     CommonModule
   ],
   template: `
-<button class="background-color: blue-500 text-black font-bold py-2 px-4 rounded">
+<button class="hover:bg-blue-600" [ngClass]="styleByVariant()">
   @if (label(); as label){
     {{ label }}
   }
 </button>
-  `,
-  styleUrl: './button.css'
+  `
 })
 export class Button {
   label = input<string | null>(null);
   variant = input<ButtonVariant>('primary');
+
+  styleByVariant = computed(() => VARIANT_CLASSES[this.variant()]);
 }
