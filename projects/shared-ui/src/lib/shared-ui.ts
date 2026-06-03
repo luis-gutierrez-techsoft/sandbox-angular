@@ -6,4 +6,5 @@ import { Component } from '@angular/core';
   template: ` <p>shared-ui works!</p> `,
   styles: ``,
 })
-export class SharedUi {}
+export class SharedUI {}
+export * from './components/button/button';
