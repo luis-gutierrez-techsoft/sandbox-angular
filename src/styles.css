@@ -4,4 +4,5 @@
 
 @theme {
   --bg-primary-boton: oklch(40.44% 0.113 19);
+  --bg-secundary-boton: oklch(40.44% 0.113 19);
 }

@@ -4,8 +4,8 @@ import { Component, computed, input } from '@angular/core';
 type ButtonVariant = 'primary' | 'secondary';
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  primary: 'bg-(--color-primary) text-white',
-  secondary: 'bg-var(--button-secondary-bg) text-white',
+  primary: 'bg-(--bg-primary-boton) text-white',
+  secondary: 'bg-(--bg-secundary-boton, #00ff00) text-white',
 }
 
 @Component({
