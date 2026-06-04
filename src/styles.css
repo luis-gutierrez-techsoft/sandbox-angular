@@ -2,7 +2,7 @@
 
 @import 'tailwindcss';
 
-@theme {
-  --bg-primary-boton: oklch(40.44% 0.113 19);
-  --bg-secundary-boton: oklch(40.44% 0.113 19);
+:root {
+  /*--lib-btn-primary-bg: rgb(185, 35, 0);*/
+  --lib-color-primary: rgb(0, 125, 42);
 }

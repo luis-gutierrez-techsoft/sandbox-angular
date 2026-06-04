@@ -24,7 +24,10 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.css"]
+            "styles": [
+              "projects\\shared-ui\\src\\lib\\styles.css",
+              "src\\styles.css"
+            ]
           },
           "configurations": {
             "production": {

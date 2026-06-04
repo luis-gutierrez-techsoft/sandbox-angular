@@ -4,8 +4,8 @@ import { Component, computed, input } from '@angular/core';
 type ButtonVariant = 'primary' | 'secondary';
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
-  primary: 'bg-(--bg-primary-boton) text-white',
-  secondary: 'bg-(--bg-secundary-boton, #00ff00) text-white',
+  primary: 'bg-(--lib-btn-primary-bg) text-(--lib-btn-primary-text)',
+  secondary: 'bg-(--lib-btn-secondary-bg) text-(--lib-btn-secondary-text)',
 }
 
 @Component({
@@ -14,7 +14,7 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
     CommonModule
   ],
   template: `
-<button class="hover:bg-blue-600" [ngClass]="styleByVariant()">
+<button class="hover:bg-(--lib-btn-primary-bg-hover)" [ngClass]="styleByVariant()">
   @if (label(); as label){
     {{ label }}
   }

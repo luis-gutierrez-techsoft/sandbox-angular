@@ -3,5 +3,17 @@
   "dest": "../../dist/shared-ui",
   "lib": {
     "entryFile": "src/public-api.ts"
-  }
+  },
+  "assets": [
+    {
+      "input": "src/lib",
+      "glob": "_theme.css",
+      "output": "."
+    },
+    {
+      "input": "src/lib",
+      "glob": "styles.css",
+      "output": "."
+    }
+  ]
 }
