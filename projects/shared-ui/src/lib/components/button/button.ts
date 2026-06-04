@@ -15,15 +15,17 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   ],
   template: `
 <button class="hover:bg-(--lib-btn-primary-bg-hover)" [ngClass]="styleByVariant()">
-  @if (label(); as label){
-    {{ label }}
+  @if (svgLeft()){
+    <img [src]="svgLeft()" alt="icon" class="w-4 h-4 mr-2">
   }
+  {{ label() }}
 </button>
   `
 })
 export class Button {
-  label = input<string | null>(null);
+  label = input.required<string>();
   variant = input<ButtonVariant>('primary');
+  svgLeft = input<string | null>(null);
 
   styleByVariant = computed(() => VARIANT_CLASSES[this.variant()]);
 }
