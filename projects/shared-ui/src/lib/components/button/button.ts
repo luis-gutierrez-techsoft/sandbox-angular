@@ -1,5 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component, computed, input } from '@angular/core';
+import { Icon } from '../../icons/icon';
 
 type ButtonVariant = 'primary' | 'secondary' | 'error';
 
@@ -12,11 +13,14 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
 @Component({
   selector: 'lib-button',
   imports: [
-    CommonModule
+    CommonModule,
+    Icon
   ],
   template: `
 <button [ngClass]="styleByVariant()">
-  @if (svgLeft()){
+  @if (iconLeft()){
+    <lib-icon [name]="iconLeft()!" class="w-4 h-4 mr-2"></lib-icon>
+  } @else if (svgLeft()){
     <img [src]="svgLeft()" alt="icon" class="w-4 h-4 mr-2">
   }
   {{ label() }}
@@ -26,6 +30,9 @@ const VARIANT_CLASSES: Record<ButtonVariant, string> = {
 export class Button {
   label = input.required<string>();
   variant = input<ButtonVariant>('primary');
+  /** Nombre de icono registrado en el IconRegistry (recoloreable, hereda el color del texto). */
+  iconLeft = input<string | null>(null);
+  /** @deprecated Usa `iconLeft` con un icono registrado. Path a un SVG mostrado como <img> (no recoloreable). */
   svgLeft = input<string | null>(null);
 
   styleByVariant = computed(() => VARIANT_CLASSES[this.variant()]);

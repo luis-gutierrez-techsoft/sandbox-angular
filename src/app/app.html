@@ -1,3 +1,15 @@
-<div class="flex justify-center items-center">
-  <lib-button variant="error" label="Hello World">Primary Button</lib-button>
+<div class="flex flex-col gap-6 justify-center items-center p-8">
+
+  <!-- Iconos sueltos: heredan color del tema via currentColor y tamano via clases -->
+  <div class="flex gap-4 items-center">
+    <lib-icon name="check" class="w-6 h-6 text-(--lib-color-primary)"></lib-icon>
+    <lib-icon name="close" class="w-6 h-6 text-(--lib-color-secondary)"></lib-icon>
+    <lib-icon name="chevron-right" class="w-6 h-6"></lib-icon>
+    <!-- 'star' es un icono nuevo definido por el caller en app.config.ts -->
+    <lib-icon name="star" class="w-6 h-6 text-(--lib-color-primary)"></lib-icon>
+  </div>
+
+  <!-- Boton con icono por nombre: el icono toma el color del texto del boton -->
+  <lib-button iconLeft="check" label="Guardar"></lib-button>
+
 </div>

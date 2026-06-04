@@ -1,0 +1,6 @@
+:root {
+  --lib-color-primary: rgb(125, 155, 0);
+  --lib-color-secondary: #00ff00;
+  --lib-color-on-primary: #ffffff;
+  --lib-color-on-secondary: #000000;
+}

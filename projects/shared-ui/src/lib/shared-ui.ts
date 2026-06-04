@@ -8,3 +8,7 @@ import { Component } from '@angular/core';
 })
 export class SharedUI {}
 export * from './components/button/button';
+export * from './icons/icon-set';
+export * from './icons/default-icons';
+export * from './icons/icon-registry';
+export * from './icons/icon';
