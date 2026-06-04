@@ -1,12 +1,10 @@
 :root {
   --lib-color-primary: rgb(125, 155, 0);
-  --lib-color-primary-hover: rgb(100, 125, 0);
   --lib-color-secondary: #00ff00;
   --lib-color-on-primary: #ffffff;
-  --lib-color-on-secondary: #ffffff;
+  --lib-color-on-secondary: #000000;
 
   --lib-btn-primary-bg: var(--lib-color-primary);
-  --lib-btn-primary-bg-hover: var(--lib-color-primary-hover);
   --lib-btn-primary-text: var(--lib-color-on-primary);
   --lib-btn-secondary-bg: var(--lib-color-secondary);
   --lib-btn-secondary-text: var(--lib-color-on-secondary);
